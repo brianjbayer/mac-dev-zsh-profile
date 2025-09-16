@@ -10,7 +10,10 @@
 eval "$(${homebrew_prefix}/bin/brew shellenv)"
 unset homebrew_prefix
 
-# -- PACKAGE MANAGERS --
+# Disable updating auto-update casks (binaries)
+# export HOMEBREW_NO_UPGRADE_AUTO_UPDATES_CASKS=1
+
+# -- VERSION MANAGERS --
 # Put any nvm, rbenv/rvm, etc config here
 
 # -- UTILITIES (ETC.) --

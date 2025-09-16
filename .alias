@@ -3,15 +3,19 @@ alias lsa='ls -al'
 alias cls='clear'
 
 # Docker Aliases
+alias doc='docker'
 alias docexec='docker exec'
 alias docexecit='docker exec -it'
-alias docims='docker images'
+# Original full display
+alias docims='docker images --no-trunc'
+alias docnuke='docker system prune -af --volumes'
 alias docopen='open /Applications/Docker.app'
+alias docprune='docker container prune -f ; docker image prune -f ; docker volume prune -f'
 alias docps='docker ps'
 alias docpsa='docker ps -a'
+alias docpsnames='docker ps --format "{{.Names}}"'
 alias docstop='docker stop'
 alias docstopall='docker stop $(docker ps -aq)'
-alias docnuke='docker system prune -af --volumes'
 
 # Git Aliases
 alias ga='git add'
