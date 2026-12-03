@@ -13,12 +13,13 @@ unset homebrew_prefix
 # Disable updating auto-update casks (binaries)
 # export HOMEBREW_NO_UPGRADE_AUTO_UPDATES_CASKS=1
 
-# -- VERSION MANAGERS --
-# Put any nvm, rbenv/rvm, etc config here
-
 # -- UTILITIES (ETC.) --
-# Enable git autocomplete
+# Enable git and shell autocomplete
+# Some commands (e.g. rv) require this
 autoload -Uz compinit && compinit
+
+# -- VERSION MANAGERS --
+# Put any nvm, rbenv/rv/rvm, etc config here
 
 # -- ALIASES --
 # If there is a ~/.alias file, source it in to profile
